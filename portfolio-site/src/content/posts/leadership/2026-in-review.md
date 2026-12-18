@@ -1,8 +1,8 @@
 ---
 title: "2026 in review"
 publishDate: 2026-12-18
-img: /assets/posts/meta-connect-2026.jpg
-img_alt: Matthew Aisthorpe wearing dark wraparound glasses at Meta Connect 2026
+img: /assets/posts/2026-in-review-verandah-dusk.jpg
+img_alt: VR glasses resting on a verandah rail at dusk, with a Christmas tree lit up in the window
 description: "A look back at leading an engineering team, finding where AI helps, and finally getting Diamond Easy onto the Quest store."
 tags:
   - Leadership
@@ -24,14 +24,20 @@ I got more out of AI this year when I connected it to the tools I already used. 
 
 Pinching to hold the steering wheel worked in Unity. It felt awkward once I actually drove. I changed it to a full-hand grab and started testing how much you could relax your fingers without letting go of the wheel. I’d check the same thing in a training app: adjusting your grip on a tool shouldn’t count as dropping it. Getting builds onto the headset sooner gave me more chances to notice things like that.
 
+With dots, Muse and Codex 6.3 Astra in the mix now, I can only imagine what the end of next year is going to look like.
+
 ## A few things I’m glad I got to do
 
 InVi AI was an [XRCC finalist](/projects/ai/invi-ai/). We were looking at how someone doing a property inspection might capture evidence without constantly going back to a phone. Working out what the glasses could handle and what belonged on the companion app was a big part of the job.
 
 I went back to [Meta Connect](/posts/xr/meta-connect-2026/) and spoke at Queensland XR Hub’s Field of Vision about how people could explore and learn about the places hosting Brisbane 2032, including from the devices they already own.
 
+In October I went to the [Canton Fair in Guangzhou](/posts/xr/canton-fair-2026/). I tried the Xrany X1 AR glasses there. Seeing how much lighter the headset could feel with some of the processing moved to a separate puck gave me a better sense of where these devices might be heading.
+
 And in December, [Diamond Easy went live on Quest](https://www.meta.com/experiences/diamond-easy/1007485185105718/). It’s a game about sitting down and finishing a diamond painting at your own pace. I’m glad it’s finally out where people can try it.
 
 ## Going into 2027
 
 I want to spend more time on work people will actually use. With AI in particular, I want to be able to point to something that got easier for a team and show how we know. I’ll still build things on the side. I just want to get better at choosing which ones to take further.
+
+*Cover rendered in Blender using [Roger Essig’s VR glasses mock-up](https://www.printables.com/model/1859639-meta-vr-glasses-mockup/files).*
